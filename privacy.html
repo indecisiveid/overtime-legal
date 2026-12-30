@@ -33,7 +33,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid #d9dce0; fon
 <h2>App blocking (Screen Time)</h2>
 <p>If you turn on app blocking on your iPhone, Overtime uses Apple's Screen Time (Family Controls) to shield the apps you pick during work sessions. Apple doesn't tell Overtime which apps you picked, only an opaque token that stays on your device.</p>
 <h2>Live Activity pushes</h2>
-<p>To keep the timer on your Lock Screen up to date when you start or stop a session on another device, Overtime sends a small update (the timer's state and a push token Apple issues to the Live Activity) through a relay server to Apple's push service. The relay passes each update on and doesn't store it. Like any web service, its host (Vercel) keeps short-lived request logs; they hold no to-dos, calendar data or anything that names you.</p>
+<p>To keep the timer on your Lock Screen up to date when the timer changes on another device (you start, pause, take a break or stop), Overtime sends a small update (the timer's state and a push token Apple issues to the Live Activity) through a relay server to Apple's push service. The relay passes each update on and doesn't store it. Like any web service, its host (Vercel) keeps short-lived request logs; they hold no to-dos, calendar data or anything that names you.</p>
 <h2>Children</h2>
 <p>Overtime isn't directed at children under 13.</p>
 <h2>Changes</h2>
